@@ -15,9 +15,19 @@ const projects = [
     image: '/cloudweave.png'
   },
   {
+    title: 'DocStream',
+    date: 'Systems / CRDT',
+    description: 'A scalable collaborative document editor backend built in Go, designed to synchronize concurrent edits in conflict-free real-time across multiple instances.',
+    tags: ['Golang', 'Concurrency', 'Real-time', 'CRDT'],
+    categories: ['backend', 'distributed'],
+    github: 'https://github.com/jhanvi857/docstream',
+    live: 'https://doc-stream-two.vercel.app/',
+    image: '/docstream.png'
+  },
+  {
     title: 'Aegis',
     date: 'Systems / ML',
-    description: 'self-healing distributed systems platform that observes a live microservice topology, predicts failures before they happen, identifies root cause, predicts how a failure will propagate, and automatically or semi-automatically executes recovery actions.',
+    description: 'Failure prediction and root-cause analysis for distributed systems with autonomous recovery for low risk',
     tags: ['Golang', 'Distributed Systems', 'Machine Learning'],
     categories: ['backend', 'distributed', 'ml'],
     github: 'https://github.com/jhanvi857/Aegis',
@@ -55,14 +65,14 @@ const projects = [
     image: '/Argus.png'
   },
   {
-    title: 'DocStream',
-    date: 'Systems / CRDT',
-    description: 'A scalable collaborative document editor backend built in Go, designed to synchronize concurrent edits in conflict-free real-time across multiple instances.',
-    tags: ['Golang', 'Concurrency', 'Real-time', 'CRDT'],
-    categories: ['backend', 'distributed'],
-    github: 'https://github.com/jhanvi857/docstream',
-    live: 'https://doc-stream-two.vercel.app/',
-    image: '/docstream.png'
+    title: 'Arbiter',
+    date: 'Database / ML',
+    description: 'Machine Learning-assisted Database Query Optimizer estimating sqlite plan latency to suggest rewrites and optimize query execution pathing.',
+    tags: ['Python', 'SQLite', 'Machine Learning', 'Database'],
+    categories: ['ml'],
+    github: 'https://github.com/jhanvi857/Arbiter',
+    live: 'https://arbiter-neon-seven.vercel.app/',
+    image: '/arbiter.png'
   },
   {
     title: 'Streamify',
@@ -85,17 +95,6 @@ const projects = [
     image: '/evora.png'
   },
   {
-    title: 'Arbiter',
-    date: 'Database / ML',
-    description: 'Machine Learning-assisted Database Query Optimizer estimating sqlite plan latency to suggest rewrites and optimize query execution pathing.',
-    tags: ['Python', 'SQLite', 'Machine Learning', 'Database'],
-    categories: ['ml'],
-    github: 'https://github.com/jhanvi857/Arbiter',
-    live: 'https://arbiter-neon-seven.vercel.app/',
-    image: '/arbiter.png'
-  },
-
-  {
     title: 'Vexor',
     date: 'API gateway/ Load Balancer',
     description: 'Go API gateway that loads configuration at startup, applies rate limiting and circuit breaking per route, load balances across healthy upstreams, and forwards traffic through a hardened reverse proxy with runtime metrics.',
@@ -105,16 +104,16 @@ const projects = [
     live: null,
     image: '/vexor.png'
   },
-  {
-    title: 'VisualBrief',
-    date: 'AI / NLP',
-    description: 'VisualBrief is a platform that transforms natural language descriptions and documents into high-quality, interactive visual diagrams. Designed for developers, architects, and business analysts.',
-    tags: ['React.js', 'Python', 'SpaCy', 'Mermaid.js'],
-    categories: ['ml', 'automation'],
-    github: 'https://github.com/jhanvi857/VisualBrief',
-    live: 'https://visual-brief.vercel.app/',
-    image: '/VisualBrief.png'
-  },
+  // {
+  //   title: 'VisualBrief',
+  //   date: 'AI / NLP',
+  //   description: 'VisualBrief is a platform that transforms natural language descriptions and documents into high-quality, interactive visual diagrams. Designed for developers, architects, and business analysts.',
+  //   tags: ['React.js', 'Python', 'SpaCy', 'Mermaid.js'],
+  //   categories: ['ml', 'automation'],
+  //   github: 'https://github.com/jhanvi857/VisualBrief',
+  //   live: 'https://visual-brief.vercel.app/',
+  //   image: '/VisualBrief.png'
+  // },
   // {
   //   title: 'Meridian',
   //   date: 'ML/ RMI',
